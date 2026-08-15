@@ -1,9 +1,9 @@
 import os
 import requests
-from dotenv import load_dotenv
+from dotenv import load_dotenv, find_dotenv
 
 # Load variables from .env into the environment
-load_dotenv()
+load_dotenv(find_dotenv())
 
 org_url = os.getenv("OKTA_ORG_URL")
 api_token = os.getenv("OKTA_API_TOKEN")
